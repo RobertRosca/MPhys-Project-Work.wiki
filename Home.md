@@ -1,0 +1,1 @@
+Some notes taken while learning Linux/HEAsoft/NuSTAR data analysis
