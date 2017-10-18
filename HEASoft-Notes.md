@@ -7,7 +7,7 @@ NuSTAR quick guide: https://heasarc.gsfc.nasa.gov/docs/nustar/analysis/nustar_qu
 
 NuSTAR full guide: https://heasarc.gsfc.nasa.gov/docs/nustar/analysis/nustar_swguide.pdf
 
-When downloading the HEASoft packages **make sure to tick `Caltools` and `Futils`** as well as `NuSTAR` (or just tick  the whole general use section) under the `Mission-Specific Tools` heading
+When downloading the HEASoft packages **make sure to tick `Caltools` and `Futils`** as well as `NuSTAR` (or just tick  the whole general use section, file around 2GB in size) under the `Mission-Specific Tools` heading
 
 ## Setup
 
