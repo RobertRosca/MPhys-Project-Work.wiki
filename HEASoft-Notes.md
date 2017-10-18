@@ -77,8 +77,6 @@ where:
 
 Past this the full data and file structure isn't too important
 
-***
-
 ### Data Calibration
 
 Setting up the calibration software is described here: https://heasarc.gsfc.nasa.gov/docs/heasarc/caldb/install.html
