@@ -13,6 +13,10 @@ When downloading the HEASoft packages **make sure to tick `Caltools` and `Futils
 
 Sometimes the `./configure` command fails to run on all required folders, may have to manually go to a folder and run `./configure` there, then go back to the main `heasoft/BUILD_DIR` folder and run `./configure` again
 
+Added line to `headas-init.sh` to set HEAEDAS directory on run:
+
+`
+
 Added following to `./bash_aliases`:
 
 `alias heainit='echo "Running from ~/.bash_aliases" ; source /home/robert/Documents/heasoft-6.22.1/x86_64-unknown-linux-gnu-libc2.23/headas-init.sh`
@@ -101,3 +105,5 @@ Full documentation goes into details for how each step works if needed
 ### Data Analysis
 
 Once done the output folder will contain one (or more) `nuObservationID.evt` file(s), running `ds9 nuObservationID.evt` opens ds9 to view the image
+
+To view the detection for individual pixels use `fdump` command to dump the raw data from `.fits` files
