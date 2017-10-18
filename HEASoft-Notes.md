@@ -93,7 +93,9 @@ Using `nupipeline` runs **all calibration** on the raw data sequentially, comman
 
 If currently in the nuObservarionID folder, using `${PWD##*/}` gives the name of the folder. So if in `/Documents/nustar/nustar_archive/80001020002`, entering `${PWD##*/}` gives `80001020002: command not found`
 
-Instead of typing in `steminputs=nuObservationID` manually, can type in `steminputs=nu${PWD##*/}`
+Instead of typing in `steminputs=nuObservationID` manually, can type in `steminputs=nu${PWD##*/}`:
+
+`nupipeline indir=./ steminputs=nu${PWD##*/} outdir=./out`
 
 Full documentation goes into details for how each step works if needed
 
