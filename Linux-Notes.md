@@ -8,6 +8,8 @@ Use `chmod +x` to make `.sh` files actually executable
 
 The `export` command in `.sh` files exports the variable to the sub-shell of the `.sh` file, have to use `source` instead of `export` to have the variables get exported to the current shell
 
+If currently in the nuObservarionID folder, using `${PWD##*/}` gives the name of the folder. So if in `/Documents/nustar/nustar_archive/80001020002`, entering `${PWD##*/}` gives `80001020002: command not found`
+
 ## VNCServer
 
 Sticking to a block of `vncserver` displays, can pick display number with `vncserver :#`
