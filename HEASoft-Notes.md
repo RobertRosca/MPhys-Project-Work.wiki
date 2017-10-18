@@ -1,5 +1,14 @@
 # HEASoft-Related Notes
 
+
+HEASoft install is described here: https://heasarc.gsfc.nasa.gov/lheasoft/install.html
+
+NuSTAR quick guide: https://heasarc.gsfc.nasa.gov/docs/nustar/analysis/nustar_quickstart_guide.pdf
+
+NuSTAR full guide: https://heasarc.gsfc.nasa.gov/docs/nustar/analysis/nustar_swguide.pdf
+
+When downloading the HEASoft packages **make sure to tick `Caltools` and `Futils`** as well as `NuSTAR` (or just tick  the whole general use section) under the `Mission-Specific Tools` heading
+
 ## Setup
 
 Sometimes the `./configure` command fails to run on all required folders, may have to manually go to a folder and run `./configure` there, then go back to the main `heasoft/BUILD_DIR` folder and run `./configure` again
@@ -25,14 +34,6 @@ ftp://heasarc.gsfc.nasa.gov/caldb/data/nustar
 ## Data Processing
 
 ### Introduction
-
-HEASoft install is described here: https://heasarc.gsfc.nasa.gov/lheasoft/install.html
-
-NuSTAR quick guide: https://heasarc.gsfc.nasa.gov/docs/nustar/analysis/nustar_quickstart_guide.pdf
-
-NuSTAR full guide: https://heasarc.gsfc.nasa.gov/docs/nustar/analysis/nustar_swguide.pdf
-
-
 
 Three main processing stages:
 
@@ -80,8 +81,6 @@ Past this the full data and file structure isn't too important
 ### Data Calibration
 
 Setting up the calibration software is described here: https://heasarc.gsfc.nasa.gov/docs/heasarc/caldb/install.html
-
-When downloading the HEASoft packages make sure to tick `Caltools` as well as `NuSTAR` under the `Mission-Specific Tools` heading
 
 Nothing else to add past the instructions
 
