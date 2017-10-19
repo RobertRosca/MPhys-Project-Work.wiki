@@ -59,13 +59,50 @@ Effectively leads to three (ish) 'levels' of data:
 
 ***
 
-The folder codes (e.g. `nu10012001002`) aren't random or just date-based:
+The folder codes (e.g. `nu10012001002`) aren't random or just date-based, format is `nuObservationID [M][xx]_[ll].ss`
 
-nuObservationID [M][xx]_[ll].ss
+Every NuSTAR observation is assigned a unique 11 digit number of the form CPPttxxxvvv that is a combination of an 8 digit target identification number and a 3 digit visit number, where:
+
+C is the "source" category defined as:
+
+      0 Non-pointing data (e.g. IOC) or safe hold
+      1 Calibration observations, e.g. Crab nebula
+      2 Solar system objects (e.g. the Sun)
+      3 Galactic compact sources (stars, CVs, X-ray binaries, isolated 
+        neutron stars)
+      4 Non-ToO Supernovae, Supernova remnants, and Galactic diffuse emission
+      5 Normal galaxies
+      6 Active galaxies and quasars
+      7 Galaxy clusters and extragalactic diffuse objects
+      8 Proposed ToO's and Directors Discretionary Time
+      9 Non-proposal ToO's 
+
+PP is two digits used to identify the program type as:
+
+      00 is assigned to the first 2 year primary mission (2012 to 2014)
+      01, 02 etc increments for each additional year of operation 
+         (synchronized with possible GO time)
+
+tt is the program type within that PP. The value is reset at each PP. The tt values are the following:
+
+       01 single observation of an object.
+       02 multiple observation (monitoring) of the same object.
+       10-59 reserved to tiling/mosaic/raster scan programs. These programs 
+             include several different targets (pointings) not at the same 
+	     sky position but are very close.       
+      60-99 reserved to survey programs. These programs comprise observations 
+            of several objects identified to carry out a specific science 
+	    investigation.
+
+    xxx is the target number unique for a given C and PP.
+
+    vvv is the observation visit number for a given target. Multiple 
+        observations may be planned by the observer or due to operational 
+	scheduling requirements. The starting value is 001.
+
+The bit after the observation ID is for:
 
 where:
-* 'nu' is a prefix to indicate the mission name (NuSTAR);
-* 'ObservationID' is a 11 digits number to identify the observation (hereafter obsID);
 * 'M' is a one character string that identifies the focal Plane Module (A or B);
 * 'xx' is a code to identify the observing mode as defined below:
   * 01 (SCIENCE): normal observing scientific mode;
