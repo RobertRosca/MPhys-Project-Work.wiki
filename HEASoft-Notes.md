@@ -147,4 +147,8 @@ Full documentation goes into details for how each step works if needed
 
 Once done the output folder will contain one (or more) `nuObservationID.evt` file(s), running `ds9 nuObservationID.evt` opens ds9 to view the image
 
-To view the detection for individual pixels use `fdump` command to dump the raw data from `.fits` files
+To view the detection for individual pixels use `fdump` command to dump the raw data from `.fits` files as follows:
+
+`fdump nuObservatioID /output/file/path/name columns=- rows=-`
+
+Where `columns=-` and `rows=-` defaults to saving all rows and columns, can put in a number range for rows (`rows=1-20` for the first 20 rows) and names of columns (`columns="TIME X_DET1"` for the time and x-axis detection values) to select specific data
