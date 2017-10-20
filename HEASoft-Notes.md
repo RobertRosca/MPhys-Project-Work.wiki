@@ -179,3 +179,5 @@ What happens is:
 1. Data converted from `fitsrec`ord to usable `astropy.table.table.Table` type
 
 1. `hdulist` file closed
+
+There is a Julai FITSIO module, but it throws an error when trying to read these files. Either stick with Python, use Julia importing `astropy.io` and `tables` from Python or write up a fits tool for Julia which works with this data
