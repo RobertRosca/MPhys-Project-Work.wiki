@@ -164,6 +164,8 @@ from astropy.table import Table
 hdulist = fits.open(`/path/to/fits')
 
 events = Table(hdulist['events'].data)
+
+hdulist.close()
 ```
 
 What happens is:
@@ -175,3 +177,5 @@ What happens is:
 1. Data selected from events: `astropy.io.fits.fitsrec.FITS_rec`
 
 1. Data converted from `fitsrec`ord to usable `astropy.table.table.Table` type
+
+1. `hdulist` file closed
