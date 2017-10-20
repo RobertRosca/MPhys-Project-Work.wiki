@@ -152,3 +152,26 @@ To view the detection for individual pixels use `fdump` command to dump the raw 
 `fdump nuObservatioID /output/file/path/name columns=- rows=-`
 
 Where `columns=-` and `rows=-` defaults to saving all rows and columns, can put in a number range for rows (`rows=1-20` for the first 20 rows) and names of columns (`columns="TIME X_DET1"` for the time and x-axis detection values) to select specific data
+
+***
+
+Using the `astropy` module in Python it's quite easy to view/import `.fits` files for analysis:
+
+```
+from astropy.io import fits
+from astropy.table import Table
+
+hdulist = fits.open(`/path/to/fits')
+
+events = Table(hdulist['events'].data)
+```
+
+What happens is:
+
+1. `hdulist` loaded from the fits file as `astropy.io.fits.hdu.hdulist.HDUList`
+
+1. `events` selected from the `hdulist` list: `astropy.io.fits.hdu.table.BinTableHDU`
+
+1. Data selected from events: `astropy.io.fits.fitsrec.FITS_rec`
+
+1. Data converted from `fitsrec`ord to usable `astropy.table.table.Table` type
