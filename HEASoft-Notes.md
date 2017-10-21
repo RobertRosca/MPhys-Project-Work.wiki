@@ -19,7 +19,7 @@ Sometimes the `./configure` command fails to run on all required folders, may ha
 
 Added line to `headas-init.sh` to set HEAEDAS directory on run:
 
-`
+`export HEADAS='/home/robert/Documents/heasoft-6.22.1/x86_64-unknown-linux-gnu-libc2.23' `
 
 Added following to `./bash_aliases`:
 
