@@ -153,6 +153,8 @@ To view the detection for individual pixels use `fdump` command to dump the raw 
 
 Where `columns=-` and `rows=-` defaults to saving all rows and columns, can put in a number range for rows (`rows=1-20` for the first 20 rows) and names of columns (`columns="TIME X_DET1"` for the time and x-axis detection values) to select specific data
 
+Small tool to convert just the coordinates and time: [MPhys-Project-Work/fits_conv_coord.sh ](https://github.com/RobertRosca/MPhys-Project-Work/blob/master/fits_conv_coord.sh)
+
 ***
 
 Using the `astropy` module in Python it's quite easy to view/import `.fits` files for analysis:
