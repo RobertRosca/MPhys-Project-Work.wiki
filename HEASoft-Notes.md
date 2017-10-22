@@ -183,3 +183,11 @@ What happens is:
 1. `hdulist` file closed
 
 There is a Julai FITSIO module, but it throws an error when trying to read these files. Either stick with Python, use Julia importing `astropy.io` and `tables` from Python or write up a fits tool for Julia which works with this data
+
+Pandas DataFrames can't handle multi-dimensional columns, so the whole `events` table can't be converted at once, but the non-multi-dimensional parts can be. Select those parts and then convert to a `DataFrame` like:
+
+`events['TIME', 'X', 'Y', 'DET1X', 'DET1Y', 'DET2X', 'DET2Y'].to_pandas()`
+
+Alternatively convert to DataFrames and then to Feather files by:
+
+`events['TIME', 'X', 'Y', 'DET1X', 'DET1Y', 'DET2X', 'DET2Y'].to_pandas().to_feather('/path/to/feather/file')`
