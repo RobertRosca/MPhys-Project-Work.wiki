@@ -191,3 +191,11 @@ Pandas DataFrames can't handle multi-dimensional columns, so the whole `events` 
 Alternatively convert to DataFrames and then to Feather files by:
 
 `events['TIME', 'X', 'Y', 'DET1X', 'DET1Y', 'DET2X', 'DET2Y'].to_pandas().to_feather('/path/to/feather/file')`
+
+### XSELECT
+
+`xselect` to start, set satellite as `NUSTAR`, set instrument as `FPM`
+
+`read event nuObservationIDA0N_cl.evt.gz` to read the event data in
+
+`extract` to pull out data, `extract ALL` to pull out all data
