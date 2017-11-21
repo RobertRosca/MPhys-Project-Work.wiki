@@ -213,6 +213,15 @@ Alternatively convert to DataFrames and then to Feather files by:
 `RADECSYS` - Celestial coordinate system
 `MJDREFI` - MJD reference day
 `MJDREFF` - MJD reference day fraction
+
+`TCPRX13` - X image reference pixel
 `TCRVL13` - X image reference pixel coordinate (degrees)
 `TCDLT13` - X image scale (degrees/pixel)
+`TCTYP13` - X image coordinate type
+`TNULL13` - X null value
 
+`TCPRX14` - Y image reference pixel
+`TCRVL14` - Y image reference pixel coordinate (degrees)
+`TCDLT14` - Y image scale (degrees/pixel)
+`TCTYP14` - Y image coordinate type
+`TNULL14` - Y null value
