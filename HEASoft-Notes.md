@@ -199,3 +199,14 @@ Alternatively convert to DataFrames and then to Feather files by:
 `read event nuObservationIDA0N_cl.evt.gz` to read the event data in
 
 `extract` to pull out data, `extract ALL` to pull out all data
+
+### FITS Notes
+
+`RA_OBJ` - Right Ascension of object, degrees
+`DEC_OBJ` - Declination of object, degrees
+`RA_NOM` - R. A. of nominal aspect point
+`DEC_NOM` - Dec. of nominal aspect point
+`RA_PNT` - R. A. pointing, degrees
+`DEC_PNT` - Dec. pointing, degrees
+`PA_PNT` - Position angle (roll), degres
+
