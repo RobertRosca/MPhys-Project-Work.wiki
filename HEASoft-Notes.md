@@ -208,5 +208,11 @@ Alternatively convert to DataFrames and then to Feather files by:
 `DEC_NOM` - Dec. of nominal aspect point
 `RA_PNT` - R. A. pointing, degrees
 `DEC_PNT` - Dec. pointing, degrees
-`PA_PNT` - Position angle (roll), degres
+`PA_PNT` - Position angle (roll), degrees
+`EQUINOX` - Equinox of celestial coordinate system
+`RADECSYS` - Celestial coordinate system
+`MJDREFI` - MJD reference day
+`MJDREFF` - MJD reference day fraction
+`TCRVL13` - X image reference pixel coordinate (degrees)
+`TCDLT13` - X image scale (degrees/pixel)
 
