@@ -5,4 +5,4 @@ May be faster to unload FFT to the GPU in some cases, check the FFTW optimisatio
 
 ***
 
-For XPA interface through Julia add: `XPA`, `DS9` and `IPC` all from github.com/emmt
+For XPA interface through Julia add: `XPA`, `DS9` and `IPC` all from https://github.com/emmt
