@@ -17,3 +17,9 @@ Sticking to a block of `vncserver` displays, can pick display number with `vncse
 To see the current ports: `lsof -i -P | grep -i "listen"`
 
 To see currently running processes `ps -ef | grep vnc` (easier to `grep $username` as multiple `vnc` instances are running on the server usually)
+
+## Downloading Observations with `wget`
+
+Use:
+
+`wget -m -e robots=off --no-parent https://heasarc.gsfc.nasa.gov/FTP/nustar/data/obs/00/8/80002017002/`
