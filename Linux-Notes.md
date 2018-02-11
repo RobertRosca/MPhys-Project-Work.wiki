@@ -27,3 +27,7 @@ To see currently running processes `ps -ef | grep vnc` (easier to `grep $usernam
 Use:
 
 `wget -m -e robots=off --no-parent https://heasarc.gsfc.nasa.gov/FTP/nustar/data/obs/00/8/80002017002/`
+
+## Saving Images with Selected Region in DS9
+
+`ds9 /mnt/hgfs/.nustar_archive_cl/80102101004/pipeline_out/nu802101004A01_cl.evt -regions /mnt/hgfs/.nustar_archive_cl/80102101004/source.reg -saveimage /mnt/hgfs/.nustar_archive_cl/80102101004/obs_reg.png -quit`
