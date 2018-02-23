@@ -1,0 +1,34 @@
+# HEASOFT Install
+
+Download from: https://heasarc.nasa.gov/lheasoft/download.html
+
+On Ubuntu, heasoft requires the additional packages:
+
+`make, gcc, gfortran, build-essential, libx11-dev, libncurses5-dev, libxt-dev`
+
+Run configure to set install to custom directory `~/Software/heasoft`
+
+./configure --prefix="~/Software/heasoft" >& config.out & tail -f config.out
+
+Then build:
+
+`make >& build.log & tail -f build.log`
+
+Then install:
+
+`make install >& install.log * tail -f install.log`
+
+***
+
+In `prefix` folder, there should be a folder for the build platform, e.g. `x86_64-unknown-linux-gnu-libc2.12`, use:
+
+`export HEADAS=/path/to/platform/folder`
+`. $HEADAS/headas-init.sh`
+
+This should work silently without errors. Now (if needed) create `.bash_aliases`, add:
+
+`HEADAS=~/path/to/platform/folder`
+`export HEADAS`
+`alias heainit=". $HEADAS/headas-init.sh"`
+
+Try running `heainit` in a new terminal, test to see if `fhelp` works.
