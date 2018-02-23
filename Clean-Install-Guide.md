@@ -32,3 +32,19 @@ This should work silently without errors. Now (if needed) create `.bash_aliases`
 `alias heainit=". $HEADAS/headas-init.sh"`
 
 Try running `heainit` in a new terminal, test to see if `fhelp` works.
+
+***
+
+# CALDB Install
+
+Follow https://heasarc.gsfc.nasa.gov/docs/heasarc/caldb/install.html
+
+Add to `.bash_aliases`:
+
+CALDB=/path/to/caldb/
+export CALDB
+alias caldbinit="source $CALDB/software/tools/caldbinit.sh`
+
+Might have to run `sudo chmod +x caldbinit.sh`
+
+***
