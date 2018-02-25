@@ -4,7 +4,7 @@ Download from: https://heasarc.nasa.gov/lheasoft/download.html
 
 On Ubuntu, heasoft requires the additional packages:
 
-`make, gcc, gfortran, build-essential, libx11-dev, libncurses5-dev, libxt-dev`
+`sudo apt-get -y install libreadline6-dev libcurl4-gnutls-dev libncurses5-dev xorg-dev gcc g++ gfortran perl-modules python-dev make build-essential libx11-dev libxt-dev`
 
 Run configure to set install to custom directory `~/Software/heasoft`
 
