@@ -2,8 +2,6 @@
 
 ***
 
+https://i.imgur.com/1YUfNKd.gifv
+
 ![](https://i.imgur.com/JrFccNF.png)
-
-***
-
-![](https://i.imgur.com/1YUfNKd.gifv)
